@@ -2,7 +2,7 @@
 let
   node = pkgs.nodejs_24;
   # yarn = pkgs.yarn.override { nodejs = node; };
-  pnpm = pkgs.pnpm.override { nodejs-slim = node; };
+  # pnpm = pkgs.pnpm.override { nodejs-slim = node; };
   ssh-wrappers = pkgs.callPackage ./ssh-ag.nix {};
   shellenv = pkgs.callPackage ./shellenv.nix {};
   csharp-ls = pkgs.callPackage ./csharp-ls.nix {};
@@ -74,7 +74,7 @@ targets.genericLinux.enable = true;
     # vim
     node
     # requires shamefully-hoist=true in ~/.npmrc
-    pnpm
+    # pnpm
     # yarn
     shellenv.bash
     # yaml
