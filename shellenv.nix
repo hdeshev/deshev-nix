@@ -35,8 +35,8 @@ source "$HOME/.cargo/env"
 
 # Emacs
 export PATH="$HOME/.config/emacs/bin:$PATH"
-export EDITOR="emacsclient -t"
-export VISUAL="emacsclient -t"
+export EDITOR="''${EDITOR:-emacsclient -t}"
+export VISUAL="''${VISUAL:-emacsclient -t}"
 alias e='emacsclient -nc -a ""'
 
 export PATH="$HOME/.bin:$PATH"
