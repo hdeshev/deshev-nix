@@ -1,6 +1,7 @@
 { config, pkgs, pkgs-unstable, ... }:
 let
   node = pkgs.nodejs_24;
+  jdk = pkgs.jdk25_headless;
   # yarn = pkgs.yarn.override { nodejs = node; };
   # pnpm = pkgs.pnpm.override { nodejs-slim = node; };
   ssh-wrappers = pkgs.callPackage ./ssh-ag.nix {};
@@ -155,7 +156,8 @@ targets.genericLinux.enable = true;
     wl-clipboard
 
     pyright
-    jdk25_headless
+    jdk
+    (pkgs.leiningen.override { jdk = jdk; })
     maven
     # terraform
     mariadb
