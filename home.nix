@@ -204,7 +204,7 @@ targets.genericLinux.enable = true;
     ffmpeg
     s3cmd
 
-    (pkgs.jdt-language-server.override { jdk = pkgs.jdk25_headless; })
+    (pkgs.jdt-language-server.override { jdk25 = pkgs.jdk25_headless; })
 
     ansible
     ansible-lint
