@@ -100,6 +100,8 @@ targets.genericLinux.enable = true;
     pkgs.mermaid-cli
     # javascript and frontend
     pkgs-unstable.prettier
+    # godot
+    pkgs.gdtoolkit_4
   ] ++
   ssh-wrappers
   ++ (with pkgs-unstable; [
