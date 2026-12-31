@@ -1,6 +1,6 @@
 { config, pkgs, pkgs-unstable, ... }:
 let
-  emacs = (pkgs-unstable.emacsPackagesFor pkgs-unstable.emacs-pgtk).emacsWithPackages (epkgs: with epkgs; [ vterm ]);
+  emacs = pkgs-unstable.emacs-pgtk;
 in
 {
   home.packages = [ emacs ];
