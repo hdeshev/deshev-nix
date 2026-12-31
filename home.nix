@@ -63,6 +63,11 @@ targets.genericLinux.enable = true;
     enableSshSupport = true;
   };
 
+  systemd.user.sessionVariables = {
+    DISPLAY = ":0";
+    WAYLAND_DISPLAY = "wayland-0";
+  };
+
   home.packages = [
     # Nix
     pkgs.nixfmt
